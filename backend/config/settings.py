@@ -25,8 +25,11 @@ SECRET_KEY = 'django-insecure-pj87cl3upfp3sf*fvfz+!i*807uuyee=&clka8%*h(5xmlq8a3
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
-
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    ".onrender.com",
+]
 
 # Application definition
 
@@ -128,4 +131,5 @@ STATIC_URL = 'static/'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    "https://your-frontend-domain.vercel.app",
 ]
