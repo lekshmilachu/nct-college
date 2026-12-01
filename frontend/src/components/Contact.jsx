@@ -22,9 +22,7 @@ function Contact() {
     setMessage('')
 
     try {
-      const response = await fetch(
-        'http://127.0.0.1:8000/api/enquiries/',
-        {
+      const response = await fetch('https://nct-college-backend.onrender.com/api/enquiries/', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json'
